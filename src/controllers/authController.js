@@ -76,6 +76,21 @@ export const refreshUserSession = async (req, res, next) => {
       new Date() > new Date(session.refreshTokenValidUntil);
 
     if (isSessionTokenExpired) {
+      await Session.deleteOne({
+        _id: session._id,
+        refreshToken,
+      });
+
+      const clearCookieOptions = {
+        httpOnly: true,
+        secure: true,
+        sameSite: 'none',
+      };
+
+      res.clearCookie('sessionId', clearCookieOptions);
+      res.clearCookie('accessToken', clearCookieOptions);
+      res.clearCookie('refreshToken', clearCookieOptions);
+
       return next(createHttpError(401, 'Session token expired'));
     }
 
