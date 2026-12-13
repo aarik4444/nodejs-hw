@@ -10,16 +10,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/CharlieChaplin13/nodejs-hw.git"
+    "url": "git+https://github.com/aarik4444/nodejs-hw.git"
   },
   "keywords": [],
-  "author": "Dariia Markovych <blanshdyubua13@gmail.com>",
+  "author": "aarik4444 <aarik4444@gmail.com>",
   "license": "ISC",
   "type": "module",
   "bugs": {
-    "url": "https://github.com/CharlieChaplin13/nodejs-hw/issues"
+    "url": "https://github.com/aarik4444/nodejs-hw/issues"
   },
-  "homepage": "https://github.com/CharlieChaplin13/nodejs-hw#readme",
+  "homepage": "https://github.com/aarik4444/nodejs-hw#readme",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "eslint": "^10.16.0",
