@@ -9,6 +9,12 @@ export const errorHandler = (err, req, res, next) => {
     });
   }
 
+  if (err.name === 'MulterError') {
+    return res.status(400).json({
+      message: err.message,
+    });
+  }
+
   const isProd = process.env.NODE_ENV === 'production';
 
   res.status(500).json({
